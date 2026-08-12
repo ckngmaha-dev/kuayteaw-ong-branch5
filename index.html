@@ -3,116 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#7a2f1f">
-<title>ก๋วยเตี๋ยวโอ่ง สาขา 5 | หนองกุงใหญ่ กระนวน ขอนแก่น</title>
+<title>ก๋วยเตี๋ยวโอ่ง สาขา 5 | กระนวน ขอนแก่น</title>
 <meta name="description" content="ก๋วยเตี๋ยวโอ่ง สาขา 5 ตำบลหนองกุงใหญ่ อำเภอกระนวน จังหวัดขอนแก่น">
 <style>
-:root{--red:#7a2f1f;--red2:#9d3f29;--cream:#fff8e9;--gold:#e3a83b;--ink:#2c211b;--muted:#76665d;--card:#fffdf8}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Thai","Tahoma",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
-a{color:inherit;text-decoration:none}
-.hero{min-height:82vh;display:grid;place-items:center;padding:28px 18px;position:relative;overflow:hidden;background:
-linear-gradient(120deg,rgba(65,22,14,.88),rgba(122,47,31,.74)),
-url("images/shop-front.jpg") center/cover}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,rgba(255,210,112,.25),transparent 32%)}
-.hero-inner{position:relative;z-index:1;max-width:980px;width:100%;text-align:center;color:white}
-.badge{display:inline-block;padding:7px 14px;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(0,0,0,.2);font-size:14px}
-h1{font-size:clamp(40px,8vw,78px);line-height:1.08;margin:18px 0 10px;font-weight:900;text-shadow:0 4px 20px rgba(0,0,0,.3)}
-.hero p{font-size:clamp(17px,3vw,23px);margin:8px auto 26px;max-width:720px}
-.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:14px;font-weight:800}
-.btn-primary{background:var(--gold);color:#3a210d}.btn-light{background:white;color:var(--red)}
-nav{position:sticky;top:0;z-index:10;background:rgba(255,248,233,.94);backdrop-filter:blur(10px);border-bottom:1px solid #ead9c0}
-.navin{max-width:1050px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
-.brand{font-weight:900;color:var(--red)}.links{display:flex;gap:18px;font-size:14px;font-weight:700}
-section{max-width:1050px;margin:auto;padding:64px 18px}
-.section-title{text-align:center;margin:0 0 12px;font-size:32px;color:var(--red)}
-.lead{text-align:center;color:var(--muted);max-width:700px;margin:0 auto 30px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid #ead9c0;border-radius:20px;padding:22px;box-shadow:0 8px 25px rgba(72,38,18,.06)}
-.icon{font-size:34px}.card h3{margin:8px 0 5px;color:var(--red)}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.gallery img{width:100%;height:260px;object-fit:cover;border-radius:18px;display:block;box-shadow:0 5px 16px rgba(60,30,15,.12)}
-.gallery img.tall{height:360px}
-.location{background:#3b2119;color:#fff}
-.location .section-title{color:#ffd477}.location .lead{color:#eadbd0}
-.location-box{max-width:760px;margin:auto;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:26px;border-radius:22px;text-align:center}
-footer{background:#24140f;color:#d9c9bf;text-align:center;padding:28px 18px;font-size:14px}
-@media(max-width:720px){
- .links a:nth-child(n+3){display:none}
- .cards{grid-template-columns:1fr}
- .gallery{grid-template-columns:1fr 1fr}
- .gallery img,.gallery img.tall{height:220px}
-}
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Thai",sans-serif;background:#fff8e9;color:#35261d;line-height:1.7}
+header{position:sticky;top:0;z-index:10;background:rgba(255,248,233,.95);backdrop-filter:blur(8px);border-bottom:1px solid #ead9bd}
+nav{max-width:1100px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:20px;color:#7a2f19} nav a{color:#35261d;text-decoration:none;margin-left:18px;font-weight:700}
+.hero{max-width:1100px;margin:0 auto;padding:48px 20px 35px;display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.1;margin:8px 0 16px;color:#6e2a18}
+.hero p{font-size:18px;color:#6b594a}
+.badge{display:inline-block;background:#f1d59d;color:#6e2a18;padding:6px 12px;border-radius:999px;font-weight:800}
+.hero img{width:100%;height:420px;object-fit:cover;border-radius:28px;box-shadow:0 15px 35px rgba(78,49,20,.16)}
+.btn{display:inline-block;background:#8d3c20;color:white;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:800;margin-top:8px}
+section{max-width:1100px;margin:auto;padding:38px 20px}
+h2{font-size:32px;color:#6e2a18;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fffdf7;border-radius:22px;overflow:hidden;box-shadow:0 8px 25px rgba(78,49,20,.09);border:1px solid #f0e2ca}
+.card img{width:100%;height:230px;object-fit:cover;display:block}
+.card div{padding:14px 16px} .card h3{margin:0;color:#6e2a18} .card p{margin:3px 0 0;color:#766557}
+.info{background:#6e2a18;color:#fff8e9;border-radius:28px;padding:28px}
+.info h2{color:#ffe5ae} .info a{color:#ffe5ae}
+.gallery{columns:3 240px;column-gap:14px} figure{margin:0 0 14px;break-inside:avoid;position:relative} figure img{width:100%;border-radius:18px;display:block} figcaption{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.55);color:white;padding:3px 10px;border-radius:999px;font-size:14px}
+footer{text-align:center;padding:28px 20px;color:#806e5d}
+@media(max-width:750px){.hero{grid-template-columns:1fr;padding-top:28px}.hero img{height:300px}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}nav a{margin-left:8px;font-size:14px}}
 </style>
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <span class="badge">🍜 ร้านอาหารท้องถิ่น • กระนวน</span>
-    <h1>ก๋วยเตี๋ยวโอ่ง<br>สาขา 5</h1>
-    <p>หนองกุงใหญ่ • อำเภอกระนวน • จังหวัดขอนแก่น</p>
-    <div class="buttons">
-      <a class="btn btn-primary" href="#menu">ดูเมนูจากภาพ</a>
-      <a class="btn btn-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=ก๋วยเตี๋ยวโอ่ง+สาขา+5+ตำบลหนองกุงใหญ่+อำเภอกระนวน+จังหวัดขอนแก่น">📍 เปิดแผนที่</a>
-    </div>
-  </div>
-</header>
+<header><nav><div class="logo">🍜 ก๋วยเตี๋ยวโอ่ง สาขา 5</div><div><a href="#menu">เมนู</a><a href="#gallery">รูปภาพ</a><a href="#contact">ร้าน</a></div></nav></header>
 
-<nav>
- <div class="navin">
-  <div class="brand">🍜 ก๋วยเตี๋ยวโอ่ง สาขา 5</div>
-  <div class="links"><a href="#about">ร้าน</a><a href="#menu">เมนู</a><a href="#gallery">ภาพร้าน</a><a href="#contact">ติดต่อ</a></div>
- </div>
-</nav>
-
-<section id="about">
- <h2 class="section-title">แวะกินง่าย ๆ ในหนองกุงใหญ่</h2>
- <p class="lead">เว็บไซต์แนะนำร้านแบบเรียบง่าย เน้นบรรยากาศร้าน อาหาร และข้อมูลสถานที่ เพื่อให้ลูกค้าหาเจอและตัดสินใจแวะมาได้ง่ายขึ้น</p>
- <div class="cards">
-  <article class="card"><div class="icon">🍜</div><h3>ก๋วยเตี๋ยว</h3><p>เมนูหลักของร้าน เหมาะกับมื้อกลางวันหรือแวะกินระหว่างทาง</p></article>
-  <article class="card"><div class="icon">🥬</div><h3>ผักและเครื่องเคียง</h3><p>จากภาพร้านมีผักสดและเครื่องเคียงเตรียมไว้สำหรับมื้ออาหาร</p></article>
-  <article class="card"><div class="icon">🏡</div><h3>บรรยากาศร้าน</h3><p>ร้านสไตล์ท้องถิ่น บรรยากาศเป็นกันเอง เหมาะกับการนั่งกินแบบสบาย ๆ</p></article>
- </div>
+<main>
+<section class="hero">
+<div>
+<span class="badge">หนองกุงใหญ่ • กระนวน • ขอนแก่น</span>
+<h1>ก๋วยเตี๋ยวโอ่ง<br>สาขา 5</h1>
+<p>ร้านก๋วยเตี๋ยวและอาหารจานเดียว บรรยากาศเรียบง่าย เป็นกันเอง เหมาะสำหรับแวะฝากท้องกับครอบครัวและเพื่อน ๆ</p>
+<a class="btn" href="#contact">ดูข้อมูลร้าน</a>
+</div>
+<img src="images/shop-front.jpg" alt="หน้าร้านก๋วยเตี๋ยวโอ่ง สาขา 5">
 </section>
 
 <section id="menu">
- <h2 class="section-title">เมนูจากภาพร้าน</h2>
- <p class="lead">รูปด้านล่างใช้จากภาพที่คุณส่งมา หากมีรูปเมนูต้นฉบับ สามารถเปลี่ยนให้คมชัดและสวยกว่านี้ได้</p>
- <div class="gallery">
-  <img class="tall" src="images/noodle-bowl.jpg" alt="ก๋วยเตี๋ยวในชาม">
-  <img class="tall" src="images/shrimp-dish.jpg" alt="อาหารจานผัดกุ้ง">
-  <img class="tall" src="images/crispy-pork.jpg" alt="อาหารผักและหมูกรอบ">
-  <img src="images/fresh-vegetables.jpg" alt="ผักสดและถั่วงอก">
-  <img src="images/fried-dish.jpg" alt="อาหารจานผัด">
-  <img src="images/food-bowl.jpg" alt="บรรยากาศโต๊ะอาหาร">
- </div>
+<h2>เมนูและอาหาร</h2>
+<div class="grid"><article class="card"><img src="images/noodle.jpg" alt="ก๋วยเตี๋ยวโอ่ง"><div><h3>ก๋วยเตี๋ยวโอ่ง</h3><p>เมนูเด่นของร้าน</p></div></article>
+<article class="card"><img src="images/shrimp.jpg" alt="อาหารจานผัด"><div><h3>อาหารจานผัด</h3><p>เลือกทานคู่กับก๋วยเตี๋ยว</p></div></article>
+<article class="card"><img src="images/crispy-pork.jpg" alt="ผัดผักหมูกรอบ"><div><h3>ผัดผักหมูกรอบ</h3><p>อิ่มอร่อยแบบจานเดียว</p></div></article>
+<article class="card"><img src="images/vegetables.jpg" alt="ผักสดและเครื่องเคียง"><div><h3>ผักสดและเครื่องเคียง</h3><p>เติมความสดใหม่ให้ทุกชาม</p></div></article>
+<article class="card"><img src="images/food.jpg" alt="เมนูอาหาร"><div><h3>เมนูอาหาร</h3><p>อาหารทำสดจากทางร้าน</p></div></article>
+<article class="card"><img src="images/table.jpg" alt="บรรยากาศโต๊ะอาหาร"><div><h3>บรรยากาศโต๊ะอาหาร</h3><p>บรรยากาศเรียบง่าย เป็นกันเอง</p></div></article></div>
 </section>
 
 <section id="gallery">
- <h2 class="section-title">บรรยากาศร้าน</h2>
- <p class="lead">ภาพร้านและพื้นที่นั่งกินจากภาพที่ส่งมา</p>
- <div class="gallery">
-  <img class="tall" src="images/shop-front.jpg" alt="หน้าร้านก๋วยเตี๋ยวโอ่ง">
-  <img class="tall" src="images/shop.jpg" alt="บรรยากาศหน้าร้าน">
-  <img class="tall" src="images/dining-area.jpg" alt="พื้นที่นั่งรับประทานอาหาร">
- </div>
+<h2>ภาพบรรยากาศร้าน</h2>
+<div class="gallery"><figure><img src="images/shop-front.jpg" alt="หน้าร้าน"><figcaption>หน้าร้าน</figcaption></figure>
+<figure><img src="images/shop-front-wide.jpg" alt="บรรยากาศหน้าร้าน"><figcaption>บรรยากาศหน้าร้าน</figcaption></figure>
+<figure><img src="images/shop-inside.jpg" alt="บรรยากาศภายในร้าน"><figcaption>บรรยากาศภายในร้าน</figcaption></figure>
+<figure><img src="images/noodle.jpg" alt="ก๋วยเตี๋ยว"><figcaption>ก๋วยเตี๋ยว</figcaption></figure>
+<figure><img src="images/shrimp.jpg" alt="อาหารจานผัด"><figcaption>อาหารจานผัด</figcaption></figure>
+<figure><img src="images/crispy-pork.jpg" alt="ผัดผักหมูกรอบ"><figcaption>ผัดผักหมูกรอบ</figcaption></figure>
+<figure><img src="images/vegetables.jpg" alt="ผักสด"><figcaption>ผักสด</figcaption></figure>
+<figure><img src="images/dining.jpg" alt="บรรยากาศการนั่งทาน"><figcaption>บรรยากาศการนั่งทาน</figcaption></figure></div>
 </section>
 
-<section class="location" id="contact">
- <h2 class="section-title">📍 พิกัดร้าน</h2>
- <div class="location-box">
-  <h3>ก๋วยเตี๋ยวโอ่ง สาขา 5</h3>
-  <p>ตำบลหนองกุงใหญ่<br>อำเภอกระนวน จังหวัดขอนแก่น</p>
-  <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=ก๋วยเตี๋ยวโอ่ง+สาขา+5+ตำบลหนองกุงใหญ่+อำเภอกระนวน+จังหวัดขอนแก่น">เปิด Google Maps</a>
- </div>
+<section id="contact">
+<div class="info">
+<h2>แวะมาที่ร้านได้เลย</h2>
+<p><strong>ก๋วยเตี๋ยวโอ่ง สาขา 5</strong><br>ตำบลหนองกุงใหญ่ อำเภอกระนวน จังหวัดขอนแก่น</p>
+<p>เว็บไซต์นี้จัดทำเพื่อแนะนำร้านและแสดงภาพบรรยากาศ/อาหารของร้าน</p>
+</div>
 </section>
-
-<footer>
- <strong>ก๋วยเตี๋ยวโอ่ง สาขา 5</strong><br>
- หนองกุงใหญ่ • กระนวน • ขอนแก่น<br><br>
- <span>เว็บไซต์ประชาสัมพันธ์ร้าน • ปรับแก้ข้อมูลและรูปได้ภายหลัง</span>
-</footer>
+</main>
+<footer>© ก๋วยเตี๋ยวโอ่ง สาขา 5 — เว็บไซต์แนะนำร้าน</footer>
 </body>
 </html>
